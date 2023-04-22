@@ -78,3 +78,5 @@ Bulk Update를 하면 되지 않을까 고민을 했지만 Bulk Update를 한다
 ### 개선 결과
 - 초기 설계시에는 500ms ~ 600ms가 걸리던 것이 캐싱을 탈 경우 평균 30ms 이하로 줄어들었고
 - 최고 피크 동시 요청을 600으로 줬을 때 처리량은 TPS 430이 측정되었고 Latecy 또한 p99가 880ms라는 고무적인 성과를 얻을 수 있었습니다.
+
+<img width="1455" alt="Screen Shot 2023-04-22 at 3 03 03 PM" src="https://user-images.githubusercontent.com/83544156/233765837-9508d185-4d63-4aa3-ae2e-69cb6892ae39.png">
